@@ -27,7 +27,7 @@ dependencies = [
     "mcp==1.30.0",
     "pydantic==2.14.2",
     "jsonschema==4.26.0",
-    "click==8.5.0",
+    "click==8.5.1",
 ]
 
 [project.scripts]
